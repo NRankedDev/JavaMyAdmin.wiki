@@ -1,0 +1,1 @@
+![Diagramm](http://imageshack.com/a/img907/3189/YqaDa5.jpg)
